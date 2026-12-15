@@ -4,7 +4,7 @@
 
 자주 쓰는 문구를 매번 손으로 치다 생기는 시간 낭비와 오타를 줄이기 위해 만들었습니다.
 
-- 접속 주소: (배포 후 추가)
+- 접속 주소: https://shortcut-helper.vercel.app
 - 기획서: [PRD.md](PRD.md) · 구현 계획: [PLAN.md](PLAN.md)
 
 ## 할 수 있는 것
