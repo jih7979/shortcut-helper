@@ -1,0 +1,5 @@
+# Vercel 배포 때 올리지 않을 파일 (비밀 정보·이 맥 전용 설정)
+.env*
+.claude
+node_modules
+.next
